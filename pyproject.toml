@@ -1,0 +1,42 @@
+[project]
+name = "four-monkeys-api"
+version = "0.0.0"
+description = "Backend FastAPI — canale di condivisione, non archivio (vedi docs/adr/0002-local-first.md)."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    # WebAuthn per la console (D366). **Non si scrive a mano**: parsing CBOR e
+    # verifica di firme sono la classe di codice in cui un errore non produce
+    # un test rosso ma una verifica che accetta tutto. Tira dentro
+    # `cryptography` e `cbor2`, e resta fuori dall'app: la usa solo `apps/admin`.
+    "webauthn",
+    # Il JWT di Cloudflare Access, verificato dall'origine (D651). Stesso
+    # motivo di `webauthn`: una firma non si verifica a mano. `cryptography`
+    # c'e' gia', quindi RS256 non tira dentro altro.
+    "pyjwt",
+    # Ricodifica l'immagine di un avviso (D725f): toglie i metadati (GPS
+    # compreso) e scarta i file costruiti apposta prima che arrivino al
+    # decoder di ogni telefono. Approvata dall'utente il 5.11.
+    "pillow",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+    # Solo per il TestClient di FastAPI: senza, un endpoint non si prova.
+    # Resta di sviluppo — la chiamata a Google la fa `urllib` di libreria
+    # standard, cosi' non entra niente di nuovo in produzione.
+    "httpx",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

@@ -1,0 +1,356 @@
+{
+  "total": 2,
+  "documents": [
+    {
+      "document_id": 1955930,
+      "version": 3,
+      "locales": [
+        {
+          "version": 5,
+          "lang": "fr",
+          "title": "Contrefort E - Le Sirene",
+          "summary": "Belle escalade sur un versant peu couru. Bon équipement mais les pas durs sont bien obligatoires. Il faut donc un peu de marge.",
+          "title_prefix": "Mont Aver"
+        }
+      ],
+      "quality": "fine",
+      "geometry": {
+        "version": 1,
+        "geom": "{\"type\": \"Point\", \"coordinates\": [795690.346848, 5500281.127863]}",
+        "has_geom_detail": false
+      },
+      "activities": [
+        "mountain_climbing",
+        "rock_climbing"
+      ],
+      "elevation_min": null,
+      "elevation_max": null,
+      "height_diff_up": null,
+      "height_diff_down": null,
+      "durations": [],
+      "calculated_duration": null,
+      "height_diff_difficulties": null,
+      "orientations": [
+        "E"
+      ],
+      "global_rating": "TD+",
+      "engagement_rating": null,
+      "risk_rating": null,
+      "equipment_rating": "P1",
+      "exposition_rock_rating": null,
+      "rock_free_rating": "6a+",
+      "rock_required_rating": "6a+",
+      "aid_rating": null,
+      "climbing_outdoor_type": "multi",
+      "public_transportation_rating": "unknown service",
+      "available_langs": [
+        "fr"
+      ],
+      "areas": [
+        {
+          "document_id": 14270,
+          "version": 9,
+          "locales": [
+            {
+              "version": 1,
+              "lang": "zh",
+              "title": "意大利"
+            },
+            {
+              "version": 1,
+              "lang": "sl",
+              "title": "Italija"
+            },
+            {
+              "version": 1,
+              "lang": "ca",
+              "title": "Itàlia"
+            },
+            {
+              "version": 1,
+              "lang": "de",
+              "title": "Italien"
+            },
+            {
+              "version": 1,
+              "lang": "en",
+              "title": "Italy"
+            },
+            {
+              "version": 1,
+              "lang": "es",
+              "title": "Italia"
+            },
+            {
+              "version": 1,
+              "lang": "eu",
+              "title": "Italia"
+            },
+            {
+              "version": 2,
+              "lang": "fr",
+              "title": "Italie"
+            },
+            {
+              "version": 2,
+              "lang": "it",
+              "title": "Italia"
+            }
+          ],
+          "area_type": "country",
+          "available_langs": null,
+          "protected": false,
+          "type": "a"
+        },
+        {
+          "document_id": 14466,
+          "version": 1,
+          "locales": [
+            {
+              "version": 10,
+              "lang": "fr",
+              "title": "Mercantour - Argentera"
+            }
+          ],
+          "area_type": "range",
+          "available_langs": null,
+          "protected": false,
+          "type": "a"
+        },
+        {
+          "document_id": 280000,
+          "version": 1,
+          "locales": [
+            {
+              "version": 1,
+              "lang": "ca",
+              "title": "Província de Cuneo"
+            },
+            {
+              "version": 1,
+              "lang": "de",
+              "title": "Provinz Cuneo"
+            },
+            {
+              "version": 1,
+              "lang": "en",
+              "title": "Province of Cuneo"
+            },
+            {
+              "version": 1,
+              "lang": "es",
+              "title": "Provincia de Cuneo"
+            },
+            {
+              "version": 1,
+              "lang": "eu",
+              "title": "Cuneoko probintzia"
+            },
+            {
+              "version": 1,
+              "lang": "fr",
+              "title": "Province de Coni"
+            },
+            {
+              "version": 1,
+              "lang": "it",
+              "title": "Provincia di Cuneo"
+            }
+          ],
+          "area_type": "admin_limits",
+          "available_langs": null,
+          "protected": false,
+          "type": "a"
+        }
+      ],
+      "protected": false,
+      "type": "r",
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution_url": "https://www.camptocamp.org/routes/history/1955930/fr"
+      }
+    },
+    {
+      "document_id": 1954269,
+      "version": 1,
+      "locales": [
+        {
+          "version": 3,
+          "lang": "fr",
+          "title": "Via Tapo",
+          "summary": "Belle voie aux cotations sèches avec un équipement espacé.",
+          "title_prefix": "Parete del Maurin"
+        }
+      ],
+      "quality": "fine",
+      "geometry": {
+        "version": 1,
+        "geom": "{\"type\": \"Point\", \"coordinates\": [766911.814042, 5550102.178415]}",
+        "has_geom_detail": false
+      },
+      "activities": [
+        "rock_climbing"
+      ],
+      "elevation_min": 2006,
+      "elevation_max": 2750,
+      "height_diff_up": 750,
+      "height_diff_down": null,
+      "durations": [
+        "1"
+      ],
+      "calculated_duration": 0.262847222222222,
+      "height_diff_difficulties": 235,
+      "orientations": [
+        "SE"
+      ],
+      "global_rating": "D",
+      "engagement_rating": "II",
+      "risk_rating": null,
+      "equipment_rating": "P1+",
+      "exposition_rock_rating": "E4",
+      "rock_free_rating": "5b",
+      "rock_required_rating": "5b",
+      "aid_rating": null,
+      "climbing_outdoor_type": "multi",
+      "public_transportation_rating": "unknown service",
+      "available_langs": [
+        "fr"
+      ],
+      "areas": [
+        {
+          "document_id": 14270,
+          "version": 9,
+          "locales": [
+            {
+              "version": 1,
+              "lang": "zh",
+              "title": "意大利"
+            },
+            {
+              "version": 1,
+              "lang": "sl",
+              "title": "Italija"
+            },
+            {
+              "version": 1,
+              "lang": "ca",
+              "title": "Itàlia"
+            },
+            {
+              "version": 1,
+              "lang": "de",
+              "title": "Italien"
+            },
+            {
+              "version": 1,
+              "lang": "en",
+              "title": "Italy"
+            },
+            {
+              "version": 1,
+              "lang": "es",
+              "title": "Italia"
+            },
+            {
+              "version": 1,
+              "lang": "eu",
+              "title": "Italia"
+            },
+            {
+              "version": 2,
+              "lang": "fr",
+              "title": "Italie"
+            },
+            {
+              "version": 2,
+              "lang": "it",
+              "title": "Italia"
+            }
+          ],
+          "area_type": "country",
+          "available_langs": null,
+          "protected": false,
+          "type": "a"
+        },
+        {
+          "document_id": 14433,
+          "version": 3,
+          "locales": [
+            {
+              "version": 2,
+              "lang": "sl",
+              "title": "Queyras jug - Parpaillon - Ubaye - Orrenaye"
+            },
+            {
+              "version": 4,
+              "lang": "fr",
+              "title": "Queyras S - Parpaillon - Ubaye - Orrenaye"
+            },
+            {
+              "version": 4,
+              "lang": "it",
+              "title": "Alpi Cozie S – Queyras S – Ubaye – Val Maira"
+            }
+          ],
+          "area_type": "range",
+          "available_langs": null,
+          "protected": false,
+          "type": "a"
+        },
+        {
+          "document_id": 280000,
+          "version": 1,
+          "locales": [
+            {
+              "version": 1,
+              "lang": "ca",
+              "title": "Província de Cuneo"
+            },
+            {
+              "version": 1,
+              "lang": "de",
+              "title": "Provinz Cuneo"
+            },
+            {
+              "version": 1,
+              "lang": "en",
+              "title": "Province of Cuneo"
+            },
+            {
+              "version": 1,
+              "lang": "es",
+              "title": "Provincia de Cuneo"
+            },
+            {
+              "version": 1,
+              "lang": "eu",
+              "title": "Cuneoko probintzia"
+            },
+            {
+              "version": 1,
+              "lang": "fr",
+              "title": "Province de Coni"
+            },
+            {
+              "version": 1,
+              "lang": "it",
+              "title": "Provincia di Cuneo"
+            }
+          ],
+          "area_type": "admin_limits",
+          "available_langs": null,
+          "protected": false,
+          "type": "a"
+        }
+      ],
+      "protected": false,
+      "type": "r",
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution_url": "https://www.camptocamp.org/routes/history/1954269/fr"
+      }
+    }
+  ]
+}
